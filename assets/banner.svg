@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Oliveira">
+  <style>
+    .name { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 64px; font-weight: 800; letter-spacing: 2px; fill: #f2ede3; }
+    .handle { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 17px; fill: #ffdd00; }
+    .phrase { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 19px; fill: #b8b2a4; opacity: 0; }
+    .p1 { opacity: 1; animation: swap 12s infinite; }
+    .p2 { animation: swap 12s infinite; animation-delay: 4s; }
+    .p3 { animation: swap 12s infinite; animation-delay: 8s; }
+    @keyframes swap {
+      0% { opacity: 0; transform: translateY(6px); }
+      4% { opacity: 1; transform: translateY(0); }
+      29% { opacity: 1; transform: translateY(0); }
+      33%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    .sq { opacity: 1; animation: wave 2.4s ease-in-out infinite; }
+    @keyframes wave {
+      0%, 100% { opacity: .25; }
+      50% { opacity: 1; }
+    }
+    .cursor { fill: #ffdd00; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 0%, 55% { opacity: 1; } 56%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .phrase, .sq, .cursor { animation: none; }
+      .p1 { opacity: 1; }
+    }
+  </style>
+  <rect width="880" height="230" rx="10" fill="#14120e"/>
+  <rect x="0" y="0" width="880" height="6" fill="#ffdd00"/>
+  <text class="handle" x="48" y="58">@oliveiradev1</text>
+  <text class="name" x="44" y="126">OLIVEIRA</text>
+  <g>
+    <text class="phrase p1" x="48" y="168">&gt; gosto de programar</text>
+    <text class="phrase p2" x="48" y="168">&gt; sou viciado em café</text>
+    <text class="phrase p3" x="48" y="168">&gt; TypeScript · React · Rust · Node</text>
+  </g>
+  <rect class="cursor" x="48" y="182" width="11" height="20"/>
+  <g id="squares"></g>
+  <!-- contribution squares, wave delays -->
+  <g>
+    <rect class="sq" x="612" y="52" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:0s"/>
+    <rect class="sq" x="636" y="52" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.15s"/>
+    <rect class="sq" x="660" y="52" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.3s"/>
+    <rect class="sq" x="684" y="52" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.45s"/>
+    <rect class="sq" x="708" y="52" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.6s"/>
+    <rect class="sq" x="732" y="52" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.75s"/>
+    <rect class="sq" x="756" y="52" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.9s"/>
+    <rect class="sq" x="780" y="52" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:1.05s"/>
+    <rect class="sq" x="612" y="76" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.15s"/>
+    <rect class="sq" x="636" y="76" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.3s"/>
+    <rect class="sq" x="660" y="76" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.45s"/>
+    <rect class="sq" x="684" y="76" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.6s"/>
+    <rect class="sq" x="708" y="76" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.75s"/>
+    <rect class="sq" x="732" y="76" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.9s"/>
+    <rect class="sq" x="756" y="76" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:1.05s"/>
+    <rect class="sq" x="780" y="76" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:1.2s"/>
+    <rect class="sq" x="612" y="100" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.3s"/>
+    <rect class="sq" x="636" y="100" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.45s"/>
+    <rect class="sq" x="660" y="100" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.6s"/>
+    <rect class="sq" x="684" y="100" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.75s"/>
+    <rect class="sq" x="708" y="100" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.9s"/>
+    <rect class="sq" x="732" y="100" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:1.05s"/>
+    <rect class="sq" x="756" y="100" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:1.2s"/>
+    <rect class="sq" x="780" y="100" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:1.35s"/>
+    <rect class="sq" x="612" y="124" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:.45s"/>
+    <rect class="sq" x="636" y="124" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.6s"/>
+    <rect class="sq" x="660" y="124" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:.75s"/>
+    <rect class="sq" x="684" y="124" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:.9s"/>
+    <rect class="sq" x="708" y="124" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:1.05s"/>
+    <rect class="sq" x="732" y="124" width="16" height="16" rx="3" fill="#3fb950" style="animation-delay:1.2s"/>
+    <rect class="sq" x="756" y="124" width="16" height="16" rx="3" fill="#2c5c38" style="animation-delay:1.35s"/>
+    <rect class="sq" x="780" y="124" width="16" height="16" rx="3" fill="#1d3a24" style="animation-delay:1.5s"/>
+  </g>
+</svg>
